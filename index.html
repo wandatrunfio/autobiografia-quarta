@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La mia autobiografia – guida per le vacanze</title>
+<meta name="author" content="Wanda Trunfio">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="claude:search" content="Guida illustrata per bambini di quarta primaria per scrivere la propria autobiografia a casa durante le vacanze di Natale. A cura di una docente. Contiene lo schema dei capitoli con domande guida da spuntare, compresi gite, recite e musica preferita, un piano in tappe, le parole utili per scrivere, l'intervista ai familiari e una lista di controllo finale. Stile invernale con colori rosso, bianco e verde abete e un libro illustrato sotto la neve.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf3,#14100f);--ink:light-dark(#2a1a17,#f6ece6);--soft:light-dark(#6b5650,#c9b8b1);--red:light-dark(#c4122f,#9e0f27);--redt:#fff;--pine:light-dark(#1d5a3e,#5fbf8f);--card:light-dark(#ffffff,#211a19);--line:light-dark(#efe2d6,#3a2e2c);--gold:light-dark(#e8a317,#f0b73a);--tint:light-dark(#fdeee9,#2b1d1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(30px,5vw,44px);color:var(--red)}h3{font-size:22px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:var(--redt);padding:40px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:center}
+.hero h1{font-size:clamp(38px,6.4vw,64px);color:#fff}
+.hero p{font-size:19px;max-width:34em;margin:0 0 18px}
+.hero .go{display:inline-block;background:#fff;color:#c4122f;font-weight:800;padding:12px 22px;border-radius:999px;text-decoration:none;min-height:44px}
+.hero svg{width:100%;height:auto;display:block}
+.prog{margin-top:20px;background:rgba(255,255,255,.18);border-radius:999px;height:16px;overflow:hidden;max-width:420px}
+.prog i{display:block;height:100%;width:0;background:#fff;border-radius:999px;transition:width .4s}
+.progt{font-weight:800;margin-top:6px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:460px;margin:0 auto}}
+nav.links{background:var(--pine);color:#fff}
+nav.links .wrap{display:flex;gap:6px;padding-top:8px;padding-bottom:8px}
+nav.links a{flex:none;color:#fff;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:999px}
+nav.links a:hover{background:rgba(255,255,255,.15)}
+@media(min-width:900px){nav.links{position:sticky;top:0;z-index:5}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>La mia autobiografia</h1>
+      <p>Durante le vacanze di Natale scriverai il libro più speciale di tutti: quello sulla tua vita. Questa guida ti accompagna capitolo per capitolo. Spunta ogni capitolo quando l'hai finito!</p>
+      <a class="go" href="#capitoli">Comincia dai capitoli</a>
+      <div class="prog" aria-hidden="true"><i id="bar"></i></div>
+      <div class="progt" id="progt">0 capitoli scritti su 14</div>
+    </div>
+    <svg viewBox="0 0 520 380" role="img" aria-label="Un libro aperto sotto la neve, con un abete e una stella">
+      <circle cx="430" cy="70" r="34" fill="#ffd45c"/>
+      <circle cx="430" cy="70" r="48" fill="#ffd45c" opacity=".25"/>
+      <path d="M0 330 Q130 290 260 320 T520 310 V380 H0Z" fill="#fff" opacity=".9"/>
+      <g fill="#1d5a3e"><path d="M78 300 L118 220 L158 300Z"/><path d="M88 250 L118 175 L148 250Z"/><path d="M96 205 L118 140 L140 205Z"/></g>
+      <rect x="112" y="298" width="12" height="20" fill="#6b3b22"/>
+      <path d="M118 124 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1z" fill="#ffd45c"/>
+      <g transform="translate(170 150)">
+        <path d="M10 30 Q85 6 160 30 V200 Q85 176 10 200Z" fill="#fff"/>
+        <path d="M160 30 Q235 6 310 30 V200 Q235 176 160 200Z" fill="#fff6e9"/>
+        <path d="M160 30 V200" stroke="#e5d3c2" stroke-width="3"/>
+        <path d="M4 40 V210 Q85 186 160 210 Q235 186 316 210 V40" fill="none" stroke="#8a1022" stroke-width="8" stroke-linejoin="round"/>
+        <g stroke="#c9b4a3" stroke-width="4" stroke-linecap="round"><path d="M35 62 H130"/><path d="M35 84 H120"/><path d="M35 106 H132"/><path d="M35 128 H110"/></g>
+        <circle cx="82" cy="164" r="16" fill="#f3c9a5"/><path d="M66 158 q16 -18 32 0" fill="#6b3b22"/>
+        <rect x="190" y="52" width="94" height="70" rx="6" fill="#cfe7da"/>
+        <path d="M196 116 l26 -30 18 18 14 -12 26 24z" fill="#1d5a3e"/>
+        <circle cx="266" cy="70" r="8" fill="#ffd45c"/>
+        <g stroke="#c9b4a3" stroke-width="4" stroke-linecap="round"><path d="M190 146 H284"/><path d="M190 168 H260"/></g>
+        <path d="M150 -6 l20 0 0 52 -10 -9 -10 9z" fill="#e8a317"/>
+      </g>
+      <g fill="#fff"><circle cx="40" cy="60" r="4"/><circle cx="120" cy="40" r="3"/><circle cx="200" cy="80" r="5"/><circle cx="300" cy="40" r="3"/><circle cx="350" cy="110" r="4"/><circle cx="480" cy="160" r="5"/><circle cx="60" cy="150" r="3"/><circle cx="250" cy="130" r="3"/><circle cx="500" cy="250" r="3"/><circle cx="20" cy="240" r="4"/></g>
+    </svg>
+  </div>
+</header>
+<nav class="links" aria-label="Sezioni"><div class="wrap scroll">
+  <a href="#piano">Il piano</a><a href="#capitoli">I capitoli</a><a href="#come">Come scrivere</a><a href="#attrezzi">Parole utili</a><a href="#intervista">Intervista</a><a href="#controllo">Prima di consegnare</a><a href="#genitori">Per i genitori</a>
+</div></nav>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px}
+.step b{display:block;font-family:"Baloo 2",sans-serif;font-size:20px;color:var(--pine)}
+.step small{color:var(--soft);font-size:14px}
+.lead{font-size:19px;max-width:44em}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
+.tip{background:var(--tint);border-radius:18px;padding:16px 18px}
+</style>
+<section id="piano"><div class="wrap">
+  <h2>Il piano per le vacanze</h2>
+  <p class="lead">Non devi scrivere tutto in un giorno! Dividi il lavoro in 7 tappe da due capitoli. Scrivi circa 30–40 minuti, un giorno sì e uno no. Il giorno di Natale e il primo dell'anno riposati e fai il pieno di ricordi.</p>
+  <div class="steps" id="steps"></div>
+  <div class="tips">
+    <div class="tip"><h3>Prima di cominciare</h3>Prepara un quaderno solo per l'autobiografia, una scatola per foto e oggetti, matite colorate e la tua penna preferita.</div>
+    <div class="tip"><h3>Raccogli i ricordi</h3>Fai l'intervista ai grandi di casa, guarda le foto e cerca oggetti di quando eri piccolo. Le vacanze sono il momento perfetto: la famiglia è riunita!</div>
+    <div class="tip"><h3>Scrivi in brutta</h3>Scrivi prima in brutta copia, senza preoccuparti degli errori. Correggerai dopo, con calma.</div>
+  </div>
+</div></section>
+
+<style>
+#capitoli{background:var(--tint)}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:22px}
+.ch{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:8px}
+.ch.done{border-color:var(--pine)}
+.ch .top{display:flex;gap:12px;align-items:center}
+.num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px}
+.ch.done .num{background:var(--pine)}
+.ch h3{margin:0}
+.ch ul{margin:0;padding-left:20px}
+.ch .mat{font-size:15px;color:var(--soft)}
+.ch .idea{font-size:15px;background:var(--tint);border-radius:12px;padding:8px 12px}
+.tick{display:flex;align-items:center;gap:10px;font-weight:800;margin-top:auto;padding-top:6px;min-height:44px;cursor:pointer}
+.tick input{width:24px;height:24px;accent-color:var(--pine)}
+.reset{background:none;border:2px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--soft);margin-top:18px;min-height:44px}
+</style>
+<section id="capitoli"><div class="wrap">
+  <h2>I capitoli del tuo libro</h2>
+  <p class="lead">Ecco lo schema da seguire. Per ogni capitolo leggi le domande: non devi rispondere a tutte, scegli quelle che ti fanno venire in mente più ricordi e raccontale bene.</p>
+  <div class="chs" id="chs"></div>
+  <button class="reset" id="reset" type="button">Ricomincia: togli tutte le spunte</button>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:22px;counter-reset:f}
+.flow div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px;position:relative}
+.flow div::before{counter-increment:f;content:counter(f);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#2a1a17;font-weight:800;margin-bottom:8px}
+.ex{margin-top:22px;background:var(--card);border-left:6px solid var(--pine);border-radius:12px;padding:16px 20px;max-width:780px}
+.ex p{margin:.3em 0}
+</style>
+<section id="come"><div class="wrap">
+  <h2>Come scrivere un capitolo</h2>
+  <p class="lead">Ogni capitolo è come una piccola storia. Segui questi passi:</p>
+  <div class="flow">
+    <div><b>Un titolo originale</b><br>Non «La mia nascita», ma «Il giorno in cui tutto cominciò».</div>
+    <div><b>Quando e dove</b><br>Racconta in che periodo della tua vita siamo e in quale luogo.</div>
+    <div><b>Che cosa è successo</b><br>Racconta i fatti in ordine, con le persone che c'erano.</div>
+    <div><b>Che cosa ho provato</b><br>Le tue emozioni di allora e che cosa ne pensi oggi.</div>
+    <div><b>Una frase finale</b><br>Chiudi il capitolo o collegalo a quello dopo.</div>
+    <div><b>Un disegno o una foto</b><br>Con una didascalia sotto che spiega che cosa si vede.</div>
+  </div>
+  <div class="ex">
+    <h3>Ricordati sempre</h3>
+    <p>Scrivi in <b>prima persona</b>: io, mi, me, il mio.</p>
+    <p>Usa i <b>verbi al passato</b>: «ogni sera il nonno <i>mi raccontava</i> una storia» (abitudini); «a tre anni <i>sono andato</i> alla scuola dell'infanzia» (fatti finiti).</p>
+    <p>Nei capitoli «Io oggi» e «Io nel futuro» usa il presente e il futuro.</p>
+  </div>
+</div></section>
+
+<style>
+#attrezzi{background:var(--pine);color:#fff}
+#attrezzi h2{color:#fff}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.tool{background:rgba(255,255,255,.1);border-radius:20px;padding:18px}
+.tool h3{color:#ffd45c}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:#fff;color:#1d5a3e;border-radius:999px;padding:4px 12px;font-weight:700;font-size:15px}
+.tool ul{margin:0;padding-left:20px}
+.tool p{margin:.4em 0}
+</style>
+<section id="attrezzi"><div class="wrap">
+  <h2>La cassetta degli attrezzi</h2>
+  <p class="lead">Parole e trucchi per rendere il tuo racconto più bello. Tienili vicino mentre scrivi.</p>
+  <div class="tools">
+    <div class="tool"><h3>Parole per il tempo</h3>
+      <p><b>Per iniziare</b></p><div class="chips"><span>Tanto tempo fa</span><span>Quando ero piccolo</span><span>All'inizio</span><span>Il giorno in cui</span></div>
+      <p><b>Per continuare</b></p><div class="chips"><span>Poi</span><span>Dopo qualche mese</span><span>In seguito</span><span>L'anno dopo</span><span>Mentre</span><span>Intanto</span></div>
+      <p><b>Per concludere</b></p><div class="chips"><span>Alla fine</span><span>Finalmente</span><span>Da quel giorno</span><span>Ancora oggi</span></div>
+      <p><b>Per spiegare</b></p><div class="chips"><span>perché</span><span>così</span><span>per questo</span><span>infatti</span></div>
+    </div>
+    <div class="tool"><h3>Parole delle emozioni</h3>
+      <div class="chips"><span>felice</span><span>emozionato</span><span>orgoglioso</span><span>curioso</span><span>sollevato</span><span>stupito</span><span>imbarazzato</span><span>deluso</span><span>spaventato</span><span>triste</span><span>arrabbiato</span><span>nostalgico</span></div>
+      <p style="margin-top:12px"><b>Trucco: mostra, non dire.</b> Invece di «Ero spaventato» scrivi «Mi tremavano le gambe e stringevo forte la mano della mamma».</p>
+    </div>
+    <div class="tool"><h3>I cinque sensi</h3>
+      <p>Per ogni ricordo chiediti:</p>
+      <ul><li>Che cosa <b>vedevo</b>?</li><li>Che cosa <b>sentivo</b>, quali rumori o voci?</li><li>Che <b>profumo</b> o odore c'era?</li><li>Che cosa <b>toccavo</b>?</li><li>Che <b>sapore</b> aveva?</li></ul>
+    </div>
+    <div class="tool"><h3>Inizi che catturano</h3>
+      <ul><li>Con un dialogo: «È nato!» gridò la nonna.</li><li>Con una domanda: Sapete qual è stata la mia prima parola?</li><li>Con un dettaglio: Fuori nevicava e la stanza profumava di borotalco.</li><li>Con un mistero: Ancora non lo sapevo, ma quel giorno avrei conosciuto il mio migliore amico.</li></ul>
+    </div>
+    <div class="tool"><h3>Allunga le frasi</h3>
+      <p>Aggiungi le risposte a <b>chi? dove? quando? come? perché?</b></p>
+      <p>«Sono caduto.» diventa: «L'estate dei miei sei anni, al parco vicino a casa, sono caduto dalla bici perché volevo andare velocissimo senza rotelle.»</p>
+    </div>
+    <div class="tool"><h3>Il dialogo</h3>
+      <p>Nel «ricordo speciale» fai parlare le persone, con i due punti e le virgolette.</p>
+      <p>Usa verbi diversi da «disse»:</p>
+      <div class="chips"><span>esclamò</span><span>sussurrò</span><span>chiese</span><span>rispose</span><span>gridò</span><span>rise</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.iv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.iv ol{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px 18px 18px 44px;margin:0}
+.iv li{margin:6px 0}
+@media(max-width:760px){.iv{grid-template-columns:1fr}}
+</style>
+<section id="intervista"><div class="wrap iv">
+  <div>
+    <h2>L'intervista ai grandi</h2>
+    <p class="lead">Dei primi anni ricordi poco: chi c'era può aiutarti! Approfitta dei pranzi delle feste per intervistare genitori, nonni, zii o le persone che si prendono cura di te.</p>
+    <p>Scrivi le risposte sul quaderno oppure registrale con un adulto e ascoltale dopo. Alla fine ringrazia: ti hanno regalato un pezzo della tua storia!</p>
+  </div>
+  <ol>
+    <li>Quando e dove sono nato? Che tempo faceva?</li>
+    <li>Perché avete scelto il mio nome?</li>
+    <li>Che cosa avete provato quando mi avete visto la prima volta?</li>
+    <li>Com'ero da neonato? Dormivo, piangevo, mangiavo tanto?</li>
+    <li>Qual è stata la mia prima parola? Quando ho camminato?</li>
+    <li>Qual era il mio gioco o pupazzo preferito?</li>
+    <li>C'è una marachella o una frase buffa che ricordate?</li>
+    <li>Com'è stato il mio primo giorno alla scuola dell'infanzia?</li>
+    <li>Qual è il ricordo più bello che avete di me?</li>
+    <li>Che cosa mi augurate per il futuro?</li>
+  </ol>
+</div></section>
+
+<style>
+#controllo{background:var(--red);color:#fff}
+#controllo h2{color:#fff}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:20px}
+.checks label{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;font-weight:700;min-height:44px;cursor:pointer}
+.checks input{width:24px;height:24px;flex:none;accent-color:#1d5a3e}
+.final{margin-top:26px;background:#fff;color:#2a1a17;border-radius:20px;padding:18px 22px;max-width:780px}
+.final ul{margin:0;padding-left:20px}
+</style>
+<section id="controllo"><div class="wrap">
+  <h2>Prima di consegnare</h2>
+  <p class="lead">Rileggi ogni capitolo ad alta voce e controlla:</p>
+  <div class="checks" id="checks"></div>
+  <div class="final">
+    <h3>Per finire il libro</h3>
+    <ul><li>Ricopia in bella (oppure scrivi al computer, se la maestra è d'accordo).</li><li>Disegna la copertina con il titolo e il tuo nome.</li><li>Scrivi l'indice con i titoli dei capitoli.</li><li>Aggiungi una dedica e una pagina di ringraziamenti per chi ti ha aiutato a ricordare.</li><li>Porta il libro a scuola al rientro dalle vacanze!</li></ul>
+  </div>
+</div></section>
+
+<style>
+.par{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.par div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 18px}
+.foot{background:#131d4b;color:#d6dcf5;padding:56px 0 40px}
+.foot .wrap{display:grid;gap:28px}
+.bye{margin:0;font:800 24px "Baloo 2",sans-serif;color:#fff}
+.author{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.author img{width:96px;height:96px;border-radius:50%;background:#fff;padding:3px;box-shadow:0 0 30px rgba(80,200,220,.35)}
+.author b{display:block;color:#fff;font-size:20px}
+.foot a{color:#9ff0e6;overflow-wrap:anywhere}
+.lic{display:flex;gap:18px;align-items:center;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.15);padding-top:26px}
+.lic p{margin:0;max-width:72ch;font-size:16px}
+</style>
+<section id="genitori"><div class="wrap">
+  <h2>Per i genitori</h2>
+  <p class="lead">Grazie per accompagnare i bambini in questo lavoro. Bastano poche attenzioni.</p>
+  <div class="par">
+    <div><h3>Aiutate a ricordare</h3>Raccontate episodi, mostrate foto e oggetti, rispondete all'intervista. Lasciate però che sia il bambino a scrivere con le sue parole.</div>
+    <div><h3>Ogni storia va bene</h3>Il bambino racconta solo ciò che desidera. Se un capitolo tocca argomenti delicati, si può sostituire, per esempio con «Il primo ricordo che ho». Un disegno può prendere il posto di una foto.</div>
+    <div><h3>Tempi brevi</h3>30–40 minuti a sessione sono sufficienti. Meglio poco e spesso che tutto all'ultimo giorno.</div>
+    <div><h3>Foto e privacy</h3>Usate copie o fotografie delle foto originali. Nel libro non vanno indirizzo, numeri di telefono o altri dati personali.</div>
+  </div>
+</div></section>
+<footer class="foot">
+  <div class="wrap">
+    <p class="bye">Buone feste e buona scrittura! La tua storia è unica.</p>
+    <div class="author">
+      <img src="logo.webp" alt="Logo di Wanda Trunfio" width="96" height="96">
+      <div><b>A cura di Wanda Trunfio – docente</b>Contatti: <a href="mailto:wanda.trunfio@icbarabino.edu.it">wanda.trunfio@icbarabino.edu.it</a></div>
+    </div>
+    <div class="lic">
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it" aria-label="Licenza CC BY-NC-SA 4.0">
+        <svg width="132" height="46" viewBox="0 0 132 46" role="img" aria-label="CC BY-NC-SA"><rect width="132" height="46" rx="6" fill="#fff"/><rect x="2" y="2" width="128" height="30" rx="4" fill="#abb1aa"/><rect x="2" y="32" width="128" height="12" rx="2" fill="#000"/><circle cx="20" cy="17" r="13" fill="#fff" stroke="#000" stroke-width="2.5"/><text x="20" y="22" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="13" fill="#000">cc</text><g font-family="Arial,sans-serif" font-weight="700" fill="#000"><circle cx="52" cy="17" r="11" fill="#fff" stroke="#000" stroke-width="2"/><circle cx="52" cy="12" r="2.2"/><rect x="49.5" y="15" width="5" height="8" rx="1"/><circle cx="80" cy="17" r="11" fill="#fff" stroke="#000" stroke-width="2"/><text x="80" y="22" text-anchor="middle" font-size="13">$</text><path d="M72 9l16 16" stroke="#000" stroke-width="2.2"/><circle cx="108" cy="17" r="11" fill="#fff" stroke="#000" stroke-width="2"/><path d="M102.5 17a5.5 5.5 0 1 0 1.6-3.9" fill="none" stroke="#000" stroke-width="2.4"/><path d="M101 11v5h5z"/></g><text x="66" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="9.5" fill="#fff" letter-spacing="1.5">BY    NC    SA</text></svg>
+      </a>
+      <p>Quest'opera è distribuita con licenza <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">Creative Commons Attribuzione – Non commerciale – Condividi allo stesso modo 4.0 Internazionale</a> (CC BY-NC-SA 4.0).</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const CH=[
+ ["Copertina e titolo",["Che titolo do alla mia storia?","Quale immagine mi rappresenta?"],"Autoritratto, foto, disegno","Un titolo può essere «La storia di Giulia» oppure qualcosa di più fantasioso, come «Nove anni di avventure»."],
+ ["Mi presento",["Come mi chiamo e perché mi hanno dato questo nome?","Quanti anni ho? Dove vivo?","Come sono fisicamente? E di carattere?"],"Carta d'identità inventata, specchio, intervista","Guardati allo specchio e descrivi quello che vedi: capelli, occhi, sorriso."],
+ ["La mia famiglia",["Chi vive con me?","Come sono le persone della mia famiglia?","Che cosa facciamo insieme?","Chi sono le altre persone importanti per me (nonni, zii, cugini)?"],"Albero delle persone importanti, foto, intervista","Per ogni persona scrivi una frase tipica che dice sempre."],
+ ["I miei animali domestici",["Ho o ho avuto un animale? Come si chiama e perché?","Com'è fatto e che carattere ha?","Quando e come è arrivato da noi?","Che cosa facciamo insieme?","Se non ho un animale: quale vorrei e perché?"],"Foto, disegni, il suo collare o il suo gioco","Racconta una cosa buffa che ha combinato il tuo animale."],
+ ["Prima di nascere e la mia nascita",["Quando e dove sono nato?","Com'era quel giorno?","Chi mi aspettava?","Quanto pesavo?","Che cosa hanno provato i miei familiari?"],"Racconto dei familiari, foto, braccialetto dell'ospedale","Usa le risposte dell'intervista ai grandi."],
+ ["Quando ero piccolo (0–3 anni)",["Qual è stata la mia prima parola?","Quando ho camminato?","Qual era il mio gioco preferito?","Che marachelle facevo?"],"Foto, giocattoli, vestitini, racconti dei familiari","Scegli un oggetto di quando eri piccolo e descrivilo con i cinque sensi."],
+ ["La scuola dell'infanzia",["Come si chiamava la mia scuola?","Chi erano i miei amici e le maestre?","Com'è stato il primo giorno?","Che cosa mi piaceva fare?","Quali gite ho fatto? Dove siamo andati e che cosa mi è piaciuto di più?"],"Disegni conservati, foto di gruppo e delle gite, ricordi personali","Inizia con «Il mio primo giorno alla scuola dell'infanzia...»."],
+ ["La scuola primaria",["Come ricordo il primo giorno di prima?","Che cosa ho imparato di importante?","Quali momenti ricordo di ogni anno?","Quali gite e uscite didattiche ho fatto? Che cosa ho visto e scoperto?","Ho partecipato a recite, spettacoli o lezioni aperte di musica? Che parte avevo e come mi sentivo?","Quali feste, eventi o momenti piacevoli ricordo con la mia classe?","Sono arrivati nuovi compagni? Come li abbiamo accolti?"],"Quaderni vecchi, foto di gite, recite e feste, inviti e locandine, ricordi dei compagni","Scrivi un ricordo per ogni anno: prima, seconda, terza e quarta."],
+ ["I miei luoghi",["In quali case e città ho vissuto?","Qual è il mio posto del cuore?","Dove sono stato in vacanza?"],"Mappa disegnata, cartoline, foto di luoghi","Disegna la mappa di un luogo del cuore e mettici delle frecce con i ricordi."],
+ ["Passioni e amici",["Che cosa mi piace fare nel tempo libero?","Chi sono i miei amici?","Che cosa facciamo insieme?","Che musica mi piace ascoltare? Qual è il mio brano preferito, o quali sono i miei brani preferiti?","Suono uno strumento musicale? Quale, da quanto tempo e chi me lo insegna?"],"Oggetti delle passioni, foto, disegni, la mia playlist preferita","Spiega perché ti piace la tua passione, come se la raccontassi a chi non la conosce."],
+ ["Un ricordo speciale",["Qual è il ricordo più bello, divertente o importante della mia vita?","Che cosa è successo, passo per passo?","Che cosa ho provato?"],"È il capitolo più lungo: racconta con dialoghi","Racconta un solo momento «al rallentatore»: prima, durante, dopo."],
+ ["Io oggi",["Che cosa so fare adesso che prima non sapevo?","Quali sono i miei pregi e i miei difetti?","Che cosa mi rende felice?"],"Elenco «Io so...», autoritratto di oggi","Scrivi cinque parole che ti descrivono e un esempio per ognuna."],
+ ["Io nel futuro",["Che cosa vorrei fare da grande?","Quali sogni ho?","Come immagino me stesso tra 10 anni?"],"Disegno, collage dei sogni","Usa il futuro: «Da grande sarò...», «Andrò...»."],
+ ["Lettera a me stesso",["Che cosa voglio dire al me stesso del futuro?","Che cosa voglio ricordare di questi anni?"],"Una lettera da rileggere in quinta o alle medie","Inizia con «Caro me del futuro, oggi ho nove anni e...»."]
+];
+const PLAN=[["Tappa 1","Capitoli 0 e 1"],["Tappa 2","Capitoli 2 e 3"],["Tappa 3","Capitoli 4 e 5"],["Tappa 4","Capitoli 6 e 7"],["Tappa 5","Capitoli 8 e 9"],["Tappa 6","Capitoli 10 e 11"],["Tappa 7","Capitoli 12 e 13"]];
+const CK=["Ho scritto in prima persona","Ho usato i verbi al passato","Ho raccontato i fatti in ordine","Ho usato almeno tre parole del tempo diverse","Ho scritto che cosa provavo","Ho aggiunto almeno un dettaglio dei cinque sensi","Ho messo un dialogo nel ricordo speciale","Ho riletto ad alta voce e corretto gli errori"];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="autobio-quarta-v1";
+let st={ch:[],ck:[]};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s)st={ch:s.ch||[],ck:s.ck||[]}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+document.getElementById("steps").innerHTML=PLAN.map(p=>`<div class="step"><b>${p[0]}</b>${p[1]}<br><small>circa 2 sessioni</small></div>`).join("");
+const chs=document.getElementById("chs");
+chs.innerHTML=CH.map((c,i)=>`<article class="ch" id="cap-${i}"><div class="top"><span class="num">${i}</span><h3>${esc(c[0])}</h3></div><ul>${c[1].map(q=>`<li>${esc(q)}</li>`).join("")}</ul><div class="mat"><b>Ti serve:</b> ${esc(c[2])}</div><div class="idea"><b>Idea:</b> ${esc(c[3])}</div><label class="tick"><input type="checkbox" id="c${i}" data-i="${i}"> L'ho scritto!</label></article>`).join("");
+document.getElementById("checks").innerHTML=CK.map((t,i)=>`<label><input type="checkbox" id="k${i}" data-k="${i}"> ${esc(t)}</label>`).join("");
+const bar=document.getElementById("bar"),pt=document.getElementById("progt");
+function paint(){
+ CH.forEach((c,i)=>{const on=!!st.ch[i];document.getElementById("c"+i).checked=on;document.getElementById("cap-"+i).classList.toggle("done",on)});
+ CK.forEach((c,i)=>{document.getElementById("k"+i).checked=!!st.ck[i]});
+ const n=st.ch.filter(Boolean).length;
+ bar.style.width=(n/CH.length*100)+"%";
+ pt.textContent=n===CH.length?"Hai scritto tutti i 14 capitoli. Bravissimo!":`${n} ${n===1?"capitolo scritto":"capitoli scritti"} su 14`;
+}
+chs.addEventListener("change",e=>{const i=e.target.dataset.i;if(i==null)return;st.ch[i]=e.target.checked;save();paint()});
+document.getElementById("checks").addEventListener("change",e=>{const k=e.target.dataset.k;if(k==null)return;st.ck[k]=e.target.checked;save()});
+document.getElementById("reset").addEventListener("click",()=>{st={ch:[],ck:[]};save();paint()});
+paint();
+}
+</script>
+</body>
+</html>
